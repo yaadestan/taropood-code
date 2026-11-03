@@ -1,0 +1,18 @@
+'taropood/term-7-javascript/session-02-variables': {
+    title: 'متغیر و مقدار',
+    panes: ['html', 'css', 'js'],
+    hint: 'خروجی این فصل در console است — F12 را بزن و tab با نام Console را باز نگه دار. جعبهٔ score آماده است؛ playerName و gameOver را خودت بساز و آخرش گزارش را با template literal بنویس.',
+    html: `<main>
+  <h1>کارت بازیکن</h1>
+  <p>گزارشِ این کارت در console است — F12 را بزن.</p>
+</main>
+`,
+    css: '',
+    js: `// kart-e bazikon — motaghayyer-ha ra inja besaz
+let score = 0;
+console.log(score);
+
+score = 120;
+console.log(score);
+`,
+  },

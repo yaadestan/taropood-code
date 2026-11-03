@@ -1,0 +1,66 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <title>فرم عضویت</title>
+  </head>
+  <body>
+    <h1>عضویت در باشگاه کدنویسی</h1>
+
+    <form>
+      <p>
+        <label for="name">نام تو</label>
+        <input type="text" id="name" name="name">
+      </p>
+
+      <p>
+        <label for="email">ایمیل</label>
+        <input type="email" id="email" name="email">
+      </p>
+
+      <p>
+        <label for="age">سن</label>
+        <input type="number" id="age" name="age">
+      </p>
+
+      <p>
+        <label for="password">رمز عبور</label>
+        <input type="password" id="password" name="password">
+      </p>
+
+      <p>سطح تجربه‌ات چیست؟</p>
+      <p>
+        <input type="radio" id="level-beginner" name="level" value="beginner">
+        <label for="level-beginner">تازه‌کارم</label>
+      </p>
+      <p>
+        <input type="radio" id="level-pro" name="level" value="pro">
+        <label for="level-pro">حرفه‌ای‌ام</label>
+      </p>
+
+      <p>
+        <label for="topic">موضوع مورد علاقه</label>
+        <select id="topic" name="topic">
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="js">JavaScript</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="message">دربارهٔ خودت بنویس</label>
+        <textarea id="message" name="message"></textarea>
+      </p>
+
+      <p>
+        <input type="checkbox" id="newsletter" name="newsletter">
+        <label for="newsletter">خبرنامه برایم بیاید</label>
+      </p>
+
+      <p>
+        <button type="submit">عضو شو</button>
+      </p>
+    </form>
+  </body>
+</html>

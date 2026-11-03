@@ -1,0 +1,50 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+  padding-block: 24px;
+  padding-inline: 16px;
+}
+
+.page {
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+.comment {
+  padding-block: 12px;
+  padding-inline: 16px;
+  margin-block-end: 20px;
+  background-color: #ffffff;
+  border: 1px solid #2c2114;
+}
+
+.reply {
+  margin-block-start: 12px;
+  margin-inline-start: 32px;
+  padding-block: 10px;
+  padding-inline: 14px;
+  background-color: #cfe3f3;
+}
+
+.tag-box {
+  position: relative;
+  padding-block: 16px;
+  padding-inline: 20px;
+  background-color: #ffffff;
+  border: 1px solid #2c2114;
+}
+
+.corner {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  width: 16px;
+  height: 16px;
+  background-color: #bc3e1c;
+}

@@ -1,0 +1,50 @@
+/* styles.css */
+:root {
+  --brand: #5a4bff;
+  --ink: #172440;
+  --muted: #55607a;
+  --card-bg: #ffffff;
+  --page-bg: #eef1f7;
+  --radius: 16px;
+  --pad: 16px;
+}
+
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: var(--page-bg);
+  padding: 40px;
+}
+
+.card {
+  max-width: 320px;
+  margin-bottom: 20px;
+  padding: var(--pad);
+  background-color: var(--card-bg);
+  border: 1px solid #e4e8f0;
+  border-radius: var(--radius);
+  box-shadow: 0 12px 30px rgb(23 36 64 / 0.12);
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.card p {
+  margin: 0 0 12px;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 10px;
+  background-color: var(--brand);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.card--warm {
+  --brand: #e0663a;
+}

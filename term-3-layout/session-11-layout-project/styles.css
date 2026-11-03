@@ -1,0 +1,97 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --brand: #2a6b93;
+  --ink: #2c2114;
+  --paper: #f6edda;
+  --card: #ffffff;
+  --line: #d8ccae;
+  --space: 20px;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  color: var(--ink);
+  background-color: var(--paper);
+  line-height: 1.8;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space);
+  padding-block: 14px;
+  padding-inline: 24px;
+  background-color: var(--card);
+  border-block-end: 1px solid var(--line);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--brand);
+}
+
+.menu {
+  display: flex;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: var(--space);
+  max-width: 960px;
+  margin-inline: auto;
+  padding: var(--space);
+}
+
+.content {
+  display: grid;
+  gap: var(--space);
+}
+
+.card {
+  padding: var(--space);
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.card h2 {
+  margin-block: 0 10px;
+}
+
+.sidebar {
+  align-self: start;
+  position: sticky;
+  inset-block-start: 16px;
+  padding: var(--space);
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.sidebar h2 {
+  margin-block: 0 10px;
+}
+
+.site-footer {
+  padding-block: 20px;
+  text-align: center;
+  color: var(--ink);
+  border-block-start: 1px solid var(--line);
+}

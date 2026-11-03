@@ -1,0 +1,21 @@
+/* styles.css */
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+  line-height: 1.7;
+  padding: 24px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d8ccae;
+  border-radius: 12px;
+  padding: 16px;
+  max-width: 360px;
+}
+
+.highlight {
+  background-color: #fff3c4;
+  border-color: #e0a800;
+}

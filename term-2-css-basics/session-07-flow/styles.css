@@ -1,0 +1,41 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  padding: 24px;
+}
+
+.note {
+  background-color: #cfe3f3;
+  padding: 16px;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.tags a {
+  background-color: #2a6b93;
+  color: #ffffff;
+  padding: 4px 10px;
+}
+
+.button {
+  display: inline-block;
+  width: 200px;
+  background-color: #a36207;
+  color: #ffffff;
+  padding: 10px;
+  text-align: center;
+}
+
+.ltr {
+  direction: ltr;
+  text-align: left;
+}
+
+.draft {
+  display: none;
+}

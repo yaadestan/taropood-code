@@ -1,0 +1,48 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>نمونه‌کارهای پروانه</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>نمونه‌کارهای پروانه</h1>
+      <button id="theme-btn" type="button">تغییر تم</button>
+    </header>
+
+    <main>
+      <section class="projects">
+        <h2>پروژه‌های من</h2>
+        <button id="all-btn" class="filter" type="button">همه</button>
+        <button id="web-btn" class="filter" type="button">سایت‌ها</button>
+        <button id="fun-btn" class="filter" type="button">تمرین‌های سرگرمی</button>
+        <ul id="project-list">
+          <li>کارت پروفایل</li>
+          <li>وبلاگ شخصی</li>
+          <li>صفحهٔ فرود محصول</li>
+          <li>گالری عکس</li>
+          <li>کارت تبریک</li>
+        </ul>
+      </section>
+
+      <section class="contact">
+        <h2>پیام بده</h2>
+        <form id="contact-form">
+          <label for="name-input">اسمت:</label>
+          <input type="text" id="name-input">
+          <button type="submit">بفرست</button>
+        </form>
+        <p id="form-note"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>ساختهٔ پروانه — پایانِ تاروپود</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

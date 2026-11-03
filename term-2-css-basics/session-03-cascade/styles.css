@@ -1,0 +1,20 @@
+/* styles.css */
+body {
+  color: navy;
+}
+
+p {
+  color: gray;
+}
+
+.lead {
+  color: teal;
+}
+
+#intro {
+  color: crimson;
+}
+
+a {
+  color: inherit;
+}

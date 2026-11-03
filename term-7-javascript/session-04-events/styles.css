@@ -1,0 +1,27 @@
+/* styles.css */
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+  line-height: 1.7;
+  padding: 24px;
+}
+
+section {
+  background-color: #ffffff;
+  border: 1px solid #d8ccae;
+  border-radius: 12px;
+  padding: 16px;
+  max-width: 360px;
+  margin-block-end: 16px;
+}
+
+button {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 8px 16px;
+  border: 1px solid #b98a2f;
+  border-radius: 8px;
+  background-color: #f3d491;
+  cursor: pointer;
+}

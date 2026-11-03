@@ -1,0 +1,72 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f6edda;
+  --card: #ffffff;
+  --ink: #2c2114;
+  --muted: #5a5342;
+  --brand: #2a6b93;
+  --danger: #bc3e1c;
+  --line: #d8ccae;
+}
+
+/* tartib-e layer-ha maloom ast: component bad az base miayad */
+@layer base, components;
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    background-color: var(--bg);
+    color: var(--ink);
+    padding: 40px;
+    line-height: 1.9;
+  }
+}
+
+@layer components {
+  .card {
+    max-width: 340px;
+    margin-inline: auto;
+    padding: 24px;
+    background-color: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+  }
+
+  .card__title {
+    margin: 0 0 6px;
+    font-size: 1.3rem;
+  }
+
+  .card__text {
+    margin: 0 0 18px;
+    color: var(--muted);
+  }
+
+  .card__actions {
+    display: flex;
+    gap: 10px;
+    margin: 0;
+  }
+
+  .btn {
+    padding: 8px 18px;
+    border: 1px solid var(--brand);
+    border-radius: 10px;
+    background-color: var(--brand);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .btn--danger {
+    border-color: var(--danger);
+    background-color: var(--danger);
+  }
+}

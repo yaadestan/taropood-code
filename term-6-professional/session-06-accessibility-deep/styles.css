@@ -1,0 +1,91 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f6edda;
+  --card: #ffffff;
+  --ink: #2c2114;
+  --muted: #5a5342;
+  --brand: #2a6b93;
+  --line: #d8ccae;
+  --focus: #bc3e1c;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  padding: 40px;
+  line-height: 1.9;
+}
+
+.card {
+  max-width: 360px;
+  margin-inline: auto;
+  padding: 24px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.card h1 {
+  margin: 0 0 10px;
+  font-size: 1.4rem;
+}
+
+.menu ul {
+  display: flex;
+  gap: 16px;
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  color: var(--brand);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.desc {
+  margin: 0 0 18px;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 0;
+}
+
+.btn {
+  padding: 8px 18px;
+  border: 1px solid var(--brand);
+  border-radius: 10px;
+  background-color: var(--brand);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.icon-btn {
+  display: inline-flex;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background-color: transparent;
+  color: var(--brand);
+  cursor: pointer;
+}
+
+/* har chizi ke focus migirad yek halghe-ye didani darad */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}

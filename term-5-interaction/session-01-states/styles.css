@@ -1,0 +1,52 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+  line-height: 1.8;
+}
+
+.page {
+  padding: 32px 24px;
+}
+
+.btn {
+  font: inherit;
+  margin-inline-end: 8px;
+  padding: 10px 20px;
+  border: 1px solid #2a6b93;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #2a6b93;
+  cursor: pointer;
+}
+
+/* :hover = vaghti mous rooye dokme ast */
+.btn:hover {
+  background-color: #2a6b93;
+  color: #ffffff;
+}
+
+/* :active = lahze-ye feshordan */
+.btn:active {
+  background-color: #1f4f6e;
+}
+
+/* :focus-visible = vaghti ba safhe-kelid be dokme miresi */
+.btn:focus-visible {
+  outline: 3px solid #a36207;
+  outline-offset: 2px;
+}
+
+/* :disabled = dokme-ye gheyr-e faal; akhar minevisim ta rooye hover ghalabe konad */
+.btn:disabled {
+  border-color: #d8ccae;
+  background-color: #efe6d0;
+  color: #a89b7d;
+  cursor: not-allowed;
+}

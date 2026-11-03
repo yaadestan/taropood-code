@@ -1,0 +1,32 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f6edda;
+}
+
+.comment {
+  font-size: 1rem;
+  background-color: #ffffff;
+  border: 1px solid #d9cbaa;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.name {
+  color: #2a6b93;
+}
+
+.tag {
+  color: #ffffff;
+  background-color: #a36207;              /* fallback: rang-e sRGB */
+  background-color: oklch(55% 0.11 66);   /* modern: gamut-e vasi'-tar */
+  padding: 2px 8px;
+}
+
+.time {
+  color: #2c2114;
+  opacity: 0.55;
+}

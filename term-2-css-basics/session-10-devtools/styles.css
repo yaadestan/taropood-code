@@ -1,0 +1,27 @@
+/* styles.css */
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: #eef1f7;
+  padding: 40px;
+}
+
+.card {
+  max-width: 320px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgb(23 36 64 / 0.12);
+}
+
+.title {
+  color: #1f9d55;
+}
+
+#headline {
+  color: #d64545;
+}
+
+.body {
+  color: #55607a;
+  line-height: 1.9;
+}

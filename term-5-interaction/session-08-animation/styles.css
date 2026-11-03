@@ -1,0 +1,77 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f6edda;
+  --card: #ffffff;
+  --ink: #2c2114;
+  --muted: #6b6150;
+  --live: #55731b;
+  --line: #d8ccae;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  padding: 40px;
+  line-height: 1.9;
+}
+
+.card {
+  max-width: 340px;
+  margin-inline: auto;
+  padding: 24px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.live {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--live);
+  font-weight: 700;
+}
+
+.live__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--live);
+}
+
+.card h1 {
+  margin-block: 14px 6px;
+  font-size: 1.4rem;
+}
+
+.desc {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* @keyframes -> gam-haye harekat ra tarif mikonad */
+@keyframes heartbeat {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.6);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* faghat vaghti karbar harekat ra rad nakarde bashad */
+@media (prefers-reduced-motion: no-preference) {
+  .live__dot {
+    animation: heartbeat 1.5s ease-in-out infinite;
+  }
+}

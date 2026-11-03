@@ -1,0 +1,35 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>عکس responsive</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="post">
+      <h1>یک سفر کوتاه</h1>
+      <img
+        class="hero"
+        src="https://picsum.photos/id/1015/800/450"
+        srcset="https://picsum.photos/id/1015/400/225 400w,
+                https://picsum.photos/id/1015/800/450 800w,
+                https://picsum.photos/id/1015/1200/675 1200w"
+        sizes="(min-width: 700px) 680px, 100vw"
+        alt="رودخانه‌ای که از میان کوه‌های جنگلی می‌گذرد"
+        width="800"
+        height="450">
+      <p>این عکس روی هر عرضی اندازهٔ درستِ خودش را می‌گیرد و بدشکل نمی‌شود.</p>
+      <figure class="author">
+        <img
+          class="avatar"
+          src="https://picsum.photos/id/64/300/200"
+          alt="عکس نویسنده"
+          width="300"
+          height="200">
+        <figcaption>نوشتهٔ آوا</figcaption>
+      </figure>
+    </main>
+  </body>
+</html>

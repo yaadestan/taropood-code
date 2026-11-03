@@ -1,0 +1,79 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f6edda;
+  --card: #ffffff;
+  --ink: #2c2114;
+  --muted: #6b6150;
+  --like: #bc3e1c;
+  --save: #a36207;
+  --line: #d8ccae;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  padding: 40px;
+  line-height: 1.9;
+}
+
+.card {
+  max-width: 340px;
+  margin-inline: auto;
+  padding: 24px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.card h1 {
+  margin: 0 0 6px;
+  font-size: 1.4rem;
+}
+
+.desc {
+  margin: 0 0 18px;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin: 0;
+}
+
+.icon {
+  /* icon dar khat-e matn balaparin mimanad */
+  vertical-align: middle;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: 1px solid currentColor;
+  border-radius: 10px;
+  background-color: transparent;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn--like {
+  color: var(--like);
+}
+
+.btn--save {
+  color: var(--save);
+}
+
+.btn:hover {
+  color: var(--ink);
+}

@@ -1,0 +1,79 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #f6edda;
+  --card: #ffffff;
+  --ink: #2c2114;
+  --muted: #6b6150;
+  --brand: #2a6b93;
+  --line: #d8ccae;
+  --space: 20px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14181f;
+    --card: #1e2530;
+    --ink: #f2f4f8;
+    --muted: #aab3c5;
+    --line: #2c3644;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  color: var(--ink);
+  background-color: var(--bg);
+  line-height: 1.9;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space);
+  padding: 14px var(--space);
+  background-color: var(--card);
+  border-block-end: 1px solid var(--line);
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--brand);
+}
+
+.menu {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+main {
+  max-width: 900px;
+  margin-inline: auto;
+  padding: var(--space);
+}
+
+.intro h1 {
+  margin-block: 0 8px;
+}
+
+.site-footer {
+  padding-block: 20px;
+  text-align: center;
+  color: var(--muted);
+  border-block-start: 1px solid var(--line);
+}

@@ -1,0 +1,57 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+}
+
+.areas {
+  display: grid;
+  grid-template-columns: 1fr 240px;
+  gap: 20px;
+}
+
+/* har naahiye ra yek container elam mikonim */
+.wide,
+.narrow {
+  container-type: inline-size;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d8ccae;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card h2 {
+  margin: 0;
+  padding: 16px;
+  background-color: #2a6b93;
+  color: #ffffff;
+}
+
+.card p {
+  margin: 0;
+  padding: 16px;
+  line-height: 1.9;
+}
+
+/* vaghti container-e kart pahntar az 400px shod, radifi sho */
+@container (min-width: 400px) {
+  .card {
+    display: flex;
+  }
+
+  .card h2 {
+    flex: 0 0 40%;
+    display: flex;
+    align-items: center;
+  }
+}

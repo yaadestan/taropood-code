@@ -1,0 +1,18 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f6edda;
+  margin: 0;
+  padding: 16px;
+}
+
+.card {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 8px;
+}

@@ -1,0 +1,50 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f6edda;
+  font-family: system-ui, sans-serif;
+  padding: 24px;
+}
+
+form {
+  max-width: 320px;
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input[type="email"] {
+  padding: 8px;
+  border: 2px solid #9a8c78;
+  border-radius: 6px;
+}
+
+/* har field-e required yek pas-zamine-ye garm migirad */
+input:required {
+  background-color: #fbeecb;
+}
+
+/* rang-e marz faghat ba'd az inke karbar chizi tayp kard */
+input[type="email"]:not(:placeholder-shown):valid {
+  border-color: #2e7d32;
+}
+
+input[type="email"]:not(:placeholder-shown):invalid {
+  border-color: #c62828;
+}
+
+.terms {
+  font-weight: normal;
+}
+
+/* matn-e label vaqti checkbox tik khord sabz mishavad */
+.terms input:checked + span {
+  color: #2e7d32;
+  font-weight: bold;
+}

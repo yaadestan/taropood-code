@@ -1,0 +1,30 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f6edda;
+  margin: 0;
+  padding: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.card {
+  background-color: #2a6b93;
+  color: #ffffff;
+  padding: 24px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+@media (min-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}

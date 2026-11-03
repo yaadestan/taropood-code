@@ -1,0 +1,45 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>استایل فرم</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="page">
+      <h1>فرم تماس</h1>
+      <form class="contact">
+        <p class="field">
+          <label for="name">نام</label>
+          <input id="name" type="text" name="name">
+        </p>
+        <p class="field">
+          <label for="email">ایمیل</label>
+          <input id="email" type="email" name="email">
+        </p>
+        <p class="field">
+          <label for="topic">موضوع</label>
+          <select id="topic" name="topic">
+            <option>پرسش</option>
+            <option>پیشنهاد</option>
+            <option>گزارش مشکل</option>
+          </select>
+        </p>
+        <p class="field">
+          <label for="message">پیام</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+        </p>
+        <p class="field">
+          <label for="phone">تلفن (فعلاً غیرفعال)</label>
+          <input id="phone" type="text" name="phone" disabled>
+        </p>
+        <p class="check">
+          <label><input type="checkbox" name="accept"> قوانین را می‌پذیرم</label>
+        </p>
+        <button type="submit" class="submit">ارسال</button>
+      </form>
+    </main>
+  </body>
+</html>

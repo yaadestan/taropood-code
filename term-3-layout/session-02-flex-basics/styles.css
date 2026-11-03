@@ -1,0 +1,14 @@
+/* styles.css */
+.cards {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  padding: 16px;
+}
+
+.card {
+  padding: 24px;
+  background-color: #2a6b93;
+  color: #ffffff;
+  font-size: 24px;
+}

@@ -1,0 +1,25 @@
+'taropood/term-1-html-structure/session-10-media': {
+    title: 'ویدیو و صدا',
+    panes: ['html'],
+    hint: 'ویدیو را پخش کن، بعد controls را یک‌بار بردار و ببین کاربر به چه گیری می‌افتد. یک <audio> با آدرس نمونهٔ داخل کامنت اضافه کن، و آخرش ویدیو را به شکل <source>دار بازنویسی کن.',
+    html: `<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <title>موزهٔ علوم</title>
+  </head>
+  <body>
+    <h1>موزهٔ علوم</h1>
+
+    <h2>بافتنِ یک صفحه</h2>
+    <video src="/demo/taropood-loom.mp4"
+           width="640" height="360" controls></video>
+    <p>همان کاری که در این دوره می‌کنی، در هشت ثانیه.</p>
+
+    <!-- seda-ye nemune baraye <audio>: -->
+    <!-- /demo/three-notes.mp3 -->
+  </body>
+</html>
+`,
+    css: '',
+  },

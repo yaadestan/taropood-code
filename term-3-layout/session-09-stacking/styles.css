@@ -1,0 +1,87 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+  padding: 24px;
+}
+
+.stage {
+  position: relative;
+  height: 160px;
+  margin-bottom: 32px;
+}
+
+.box {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  padding: 10px;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.box-a {
+  top: 0;
+  right: 0;
+  background-color: #2a6b93;
+  z-index: 1;
+}
+
+.box-b {
+  top: 30px;
+  right: 60px;
+  background-color: #bc3e1c;
+}
+
+.panel {
+  position: relative;
+  height: 190px;
+  margin-bottom: 32px;
+}
+
+.card {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  width: 200px;
+  height: 120px;
+  padding: 12px;
+  background-color: #ffffff;
+  border: 2px solid #2c2114;
+  z-index: 3;
+}
+
+.badge {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  padding: 4px 10px;
+  background-color: #55731b;
+  color: #ffffff;
+  border-radius: 999px;
+  z-index: 9999;
+}
+
+.ribbon {
+  position: absolute;
+  top: 10px;
+  right: 0;
+  width: 260px;
+  padding: 10px;
+  background-color: #a36207;
+  color: #ffffff;
+  z-index: 2;
+}
+
+.frame {
+  max-width: 300px;
+  height: 90px;
+  padding: 12px;
+  background-color: #cfe3f3;
+  overflow: auto;
+}

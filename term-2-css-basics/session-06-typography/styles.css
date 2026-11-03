@@ -1,0 +1,37 @@
+/* styles.css */
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("https://cdn.jsdelivr.net/npm/@fontsource/vazirmatn/files/vazirmatn-arabic-400-normal.woff2") format("woff2");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("https://cdn.jsdelivr.net/npm/@fontsource/vazirmatn/files/vazirmatn-arabic-700-normal.woff2") format("woff2");
+  font-weight: 700;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Vazirmatn", Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+}
+
+.post {
+  font-size: 1.125rem;
+  line-height: 1.9;
+  padding: 24px;
+}
+
+.post h1 {
+  font-weight: 700;
+  text-align: center;
+}
+
+.lead {
+  font-weight: 700;
+}

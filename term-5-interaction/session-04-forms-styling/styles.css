@@ -1,0 +1,86 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+  line-height: 1.8;
+}
+
+.page {
+  padding: 24px;
+}
+
+.contact {
+  max-width: 420px;
+}
+
+.field {
+  margin-block: 0 16px;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.field label {
+  display: block;
+  margin-block-end: 4px;
+  font-weight: 700;
+}
+
+/* input/select/textarea font-e khodeshan ra darand va be ers nemibarand */
+.field input,
+.field select,
+.field textarea {
+  font: inherit;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d8ccae;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #2c2114;
+}
+
+/* selector-e sefati: faghat field-e email */
+.contact input[type="email"] {
+  border-color: #2a6b93;
+}
+
+/* selector-e sefati: har control ke disabled ast */
+.contact [disabled] {
+  background-color: #efe6d0;
+  color: #a89b7d;
+  cursor: not-allowed;
+}
+
+/* vaghti focus dakhel-e field ast, kol-e radif roshan mishavad */
+.field:focus-within {
+  background-color: #f0e7d2;
+}
+
+/* accent-color rang-e native-e checkbox ra avaz mikonad */
+.check {
+  accent-color: #2a6b93;
+}
+
+.submit {
+  font: inherit;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2a6b93;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.submit:hover {
+  background-color: #1f4f6e;
+}
+
+.submit:focus-visible {
+  outline: 3px solid #a36207;
+  outline-offset: 2px;
+}

@@ -1,0 +1,47 @@
+/* styles.css */
+@layer base, components, utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: Tahoma, sans-serif;
+    background-color: #f6edda;
+    color: #2c2114;
+    line-height: 1.7;
+    padding: 24px;
+  }
+
+  a {
+    color: #2a6b93;
+  }
+}
+
+@layer components {
+  .card {
+    background-color: #ffffff;
+    border: 1px solid #d8ccae;
+    border-radius: 12px;
+    padding: 16px;
+    max-width: 360px;
+
+    /* nesting: ghava'ed-e daroon-e card inja lah mishavand */
+    & .card__title {
+      margin-block-end: 8px;
+    }
+
+    & a {
+      color: #bc3e1c;
+    }
+  }
+}
+
+@layer utilities {
+  .muted {
+    color: #8a7f6a;
+  }
+}

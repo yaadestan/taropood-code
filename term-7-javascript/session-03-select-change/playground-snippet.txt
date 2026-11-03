@@ -1,0 +1,37 @@
+'taropood/term-7-javascript/session-03-select-change': {
+    title: 'پیدا کردن و تغییرِ عنصر',
+    panes: ['html', 'css', 'js'],
+    hint: 'عنصر را با همان selector های CSS پیدا کن، متنش را با textContent عوض کن و با classList.add کلاسِ highlight را روشن کن. اگر null گرفتی، selector را حرف‌به‌حرف با HTML مقایسه کن.',
+    html: `<main>
+  <article class="card">
+    <h1 class="card__title">کارت من</h1>
+    <p class="card__status">هنوز خبری نیست.</p>
+  </article>
+</main>
+`,
+    css: `body {
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+  line-height: 1.7;
+  padding: 24px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d8ccae;
+  border-radius: 12px;
+  padding: 16px;
+  max-width: 360px;
+}
+
+.highlight {
+  background-color: #fff3c4;
+  border-color: #e0a800;
+}
+`,
+    js: `// kart ra peyda kon — bad avazash kon
+const title = document.querySelector(".card__title");
+console.log(title.textContent);
+`,
+  },

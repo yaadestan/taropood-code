@@ -1,0 +1,65 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+  line-height: 1.7;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  background-color: #ffffff;
+  border-block-end: 1px solid #d8ccae;
+}
+
+.toolbar__title {
+  font-size: 1.2rem;
+  margin-inline-end: auto;
+}
+
+.page {
+  padding: 24px;
+}
+
+.page-footer {
+  padding: 16px 24px;
+  border-block-start: 1px solid #d8ccae;
+}
+
+/* ---------- component: btn ---------- */
+.btn {
+  font: inherit;
+  background-color: #2a6b93;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #21567a;
+}
+
+.btn:disabled {
+  background-color: #c9bfa8;
+  cursor: not-allowed;
+}
+
+/* modifier: btn-e khatar */
+.btn--danger {
+  background-color: #bc3e1c;
+}
+
+.btn--danger:hover {
+  background-color: #9e3216;
+}

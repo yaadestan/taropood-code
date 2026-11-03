@@ -1,0 +1,66 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+/* tem-e roshan: meghdar-e pishfarz-e token-ha */
+:root {
+  color-scheme: light dark;
+  --bg: #f6edda;
+  --card: #ffffff;
+  --ink: #2c2114;
+  --muted: #6b6150;
+  --brand: #2a6b93;
+  --line: #d8ccae;
+}
+
+/* tem-e tire: haman token-ha, meghdar-e digar */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14181f;
+    --card: #1e2530;
+    --ink: #f2f4f8;
+    --muted: #aab3c5;
+    --line: #2c3644;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  line-height: 1.9;
+}
+
+.page {
+  padding: 40px 20px;
+}
+
+.card {
+  max-width: 360px;
+  margin-inline: auto;
+  padding: 24px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.card h1 {
+  margin-block: 0 10px;
+  color: var(--ink);
+}
+
+.card p {
+  margin-block: 0 16px;
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 10px;
+  background-color: var(--brand);
+  color: #ffffff;
+  font-weight: 700;
+}

@@ -1,0 +1,55 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f6edda;
+  margin: 0;
+  padding: 0;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background-color: #2a6b93;
+  color: #ffffff;
+  padding: 16px;
+  font-size: 1.25rem;
+}
+
+main {
+  padding: 16px;
+}
+
+.card {
+  position: relative;
+  background-color: #ffffff;
+  border: 2px solid #2a6b93;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+.badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: #bc3e1c;
+  color: #ffffff;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.float-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background-color: #55731b;
+  color: #ffffff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-size: 1rem;
+}

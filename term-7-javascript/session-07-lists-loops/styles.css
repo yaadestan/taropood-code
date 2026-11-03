@@ -1,0 +1,43 @@
+/* styles.css */
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+  line-height: 1.7;
+  padding: 24px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d8ccae;
+  border-radius: 12px;
+  padding: 16px;
+  max-width: 360px;
+}
+
+#skills-list li {
+  margin-block-end: 4px;
+}
+
+#skill-form {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-block-start: 12px;
+}
+
+#skill-input {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #d8ccae;
+  border-radius: 8px;
+}
+
+button {
+  background-color: #f3d491;
+  color: #2c2114;
+  border: 1px solid #b98a2f;
+  border-radius: 8px;
+  padding: 6px 14px;
+  cursor: pointer;
+}

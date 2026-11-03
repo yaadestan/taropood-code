@@ -1,0 +1,19 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px;
+}
+
+.card {
+  flex: 1 1 200px;
+  padding: 24px;
+  background-color: #2a6b93;
+  color: #ffffff;
+  font-size: 20px;
+}

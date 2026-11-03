@@ -1,0 +1,74 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+  line-height: 1.8;
+}
+
+.page {
+  padding: 24px;
+  max-width: 480px;
+}
+
+/* onvan yek nava-r-e taakid-e kenari migirad */
+.page h1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.5rem;
+}
+
+/* content khali ast vali BAYAD bashad, vagarna hich chiz peyda nemishavad */
+.page h1::before {
+  content: "";
+  width: 10px;
+  height: 24px;
+  border-radius: 3px;
+  background-color: #bc3e1c;
+}
+
+.quote {
+  margin-block: 20px;
+  padding: 16px 20px;
+  border-inline-start: 4px solid #2a6b93;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.quote p {
+  margin: 0;
+}
+
+/* alamat-e naghl-e ghol: metn dakhel-e content */
+.quote p::before {
+  content: "«";
+  color: #2a6b93;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-inline-end: 4px;
+}
+
+.quote p::after {
+  content: "»";
+  color: #2a6b93;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-inline-start: 4px;
+}
+
+.more {
+  color: #2a6b93;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* flesh-e tazeini bad az matn-e link */
+.more::after {
+  content: " ←";
+}

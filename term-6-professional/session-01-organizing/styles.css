@@ -1,0 +1,70 @@
+/* styles.css */
+
+/* ---------- reset ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- base ---------- */
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+  line-height: 1.7;
+}
+
+.page {
+  max-width: 560px;
+  margin-inline: auto;
+  padding: 24px;
+}
+
+h1 {
+  margin-block-end: 20px;
+}
+
+/* ---------- layout ---------- */
+.cards {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* ---------- components ---------- */
+
+/* card */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d8ccae;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.card__title {
+  font-size: 1.1rem;
+  margin-block-end: 8px;
+}
+
+.card__price {
+  color: #55731b;
+  margin-block-end: 12px;
+}
+
+.card__buy {
+  font: inherit;
+  background-color: #2a6b93;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+/* card--featured: kart-e vizhe */
+.card--featured {
+  border-color: #bc3e1c;
+  background-color: #fff7ef;
+}

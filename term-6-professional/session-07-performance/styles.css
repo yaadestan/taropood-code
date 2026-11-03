@@ -1,0 +1,49 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f6edda;
+  --card: #ffffff;
+  --ink: #2c2114;
+  --muted: #5a5342;
+  --accent: #55731b;
+  --line: #d8ccae;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  padding: 40px;
+  line-height: 1.9;
+}
+
+.post {
+  max-width: 480px;
+  margin-inline: auto;
+  padding: 24px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.tag {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.post h1 {
+  margin: 4px 0 16px;
+  font-size: 1.5rem;
+}
+
+.hero {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}

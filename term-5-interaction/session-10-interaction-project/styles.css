@@ -1,0 +1,109 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f6edda;
+  --card: #ffffff;
+  --ink: #2c2114;
+  --muted: #6b6150;
+  --brand: #2a6b93;
+  --line: #d8ccae;
+  --open: #eaf1f6;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  padding: 40px 20px;
+  line-height: 1.9;
+}
+
+.faq {
+  max-width: 460px;
+  margin-inline: auto;
+}
+
+.faq h1 {
+  margin-block: 0 16px;
+  font-size: 1.5rem;
+}
+
+.faq-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin-block-end: 10px;
+  overflow: hidden;
+}
+
+/* checkbox penhan ast vali focusable mimanad */
+.q-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.q-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 16px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 0.2s;
+}
+
+.q-label:hover {
+  background-color: var(--open);
+}
+
+/* alamat-e + ba ::after (fasl 3), ba charkhesh-e narm (fasl 6 + 7) */
+.q-label::after {
+  content: "+";
+  color: var(--brand);
+  font-size: 1.4rem;
+  line-height: 1;
+  transition: transform 0.2s;
+}
+
+.panel {
+  max-height: 0;
+  margin: 0;
+  padding: 0 16px;
+  overflow: hidden;
+  color: var(--muted);
+  transition: max-height 0.25s ease, padding 0.25s ease;
+}
+
+/* :has() -> vaghti item baz ast (checkbox checked): panel baz shavad */
+.item:has(.q-input:checked) .panel {
+  max-height: 200px;
+  padding-block: 8px 16px;
+}
+
+.item:has(.q-input:checked) .q-label {
+  background-color: var(--open);
+}
+
+/* + -> x */
+.item:has(.q-input:checked) .q-label::after {
+  transform: rotate(45deg);
+}
+
+/* focus-visible ba safhe-kelid: halghe rooye label */
+.item:has(.q-input:focus-visible) .q-label {
+  outline: 3px solid var(--brand);
+  outline-offset: -3px;
+}

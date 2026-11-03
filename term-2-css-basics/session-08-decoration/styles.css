@@ -1,0 +1,49 @@
+/* styles.css */
+body {
+  font-family: Tahoma, sans-serif;
+  background-image: linear-gradient(160deg, #eef1f7, #d9e0ee);
+  padding: 40px;
+}
+
+.card {
+  max-width: 320px;
+  margin: 0 auto;
+  padding: 16px;
+  background-color: #ffffff;
+  border: 1px solid #e4e8f0;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgb(23 36 64 / 0.14);
+}
+
+.card-cover {
+  height: 150px;
+  border-radius: 12px;
+  background-image: url("https://picsum.photos/seed/taropood/400/220");
+  background-size: cover;
+  background-position: center;
+}
+
+.card .tag {
+  margin-top: 14px;
+  margin-bottom: 4px;
+  color: #5a4bff;
+  font-weight: 700;
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  color: #172440;
+}
+
+.card p {
+  margin: 0;
+  color: #55607a;
+  line-height: 1.9;
+}
+
+.more {
+  display: inline-block;
+  margin-top: 12px;
+  color: #5a4bff;
+  font-weight: 700;
+}

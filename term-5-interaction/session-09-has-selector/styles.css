@@ -1,0 +1,52 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f6edda;
+  --card: #ffffff;
+  --ink: #2c2114;
+  --brand: #2a6b93;
+  --line: #d8ccae;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  padding: 40px;
+  line-height: 1.9;
+}
+
+.card {
+  max-width: 360px;
+  margin-inline: auto;
+  padding: 24px;
+  background-color: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.card h2 {
+  margin-block: 0 8px;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-block-start: 16px;
+  cursor: pointer;
+  accent-color: var(--brand);
+}
+
+/* :has() -> vaghti card yek checkbox-e checked dashte bashe, khod-e card avaz mishe */
+.card:has(input:checked) {
+  background-color: #1e2530;
+  color: #f2f4f8;
+  border-color: #2c3644;
+}

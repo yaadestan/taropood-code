@@ -1,0 +1,68 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background-color: #f6edda;
+  color: #2c2114;
+  line-height: 1.8;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 20px;
+  background-color: #ffffff;
+  border-block-end: 1px solid #d8ccae;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #2a6b93;
+}
+
+/* summary = dokme-ye baz/baste kardan-e menu */
+.menu summary {
+  width: max-content;
+  cursor: pointer;
+  padding: 8px 14px;
+  border: 1px solid #d8ccae;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.menu ul {
+  list-style: none;
+  margin-block: 10px 0;
+  margin-inline: 0;
+  padding: 8px;
+  background-color: #ffffff;
+  border: 1px solid #d8ccae;
+  border-radius: 10px;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  border-radius: 6px;
+  color: #2c2114;
+}
+
+.page {
+  padding: 24px 20px;
+}
+
+/* dar safheye pahn, list-e baz-shode radifi mishavad */
+@media (min-width: 700px) {
+  .menu ul {
+    display: flex;
+    gap: 6px;
+    padding: 6px;
+  }
+}

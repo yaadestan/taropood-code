@@ -1,0 +1,82 @@
+/* styles.css */
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("https://cdn.jsdelivr.net/npm/@fontsource/vazirmatn/files/vazirmatn-arabic-400-normal.woff2") format("woff2");
+  font-weight: 400;
+}
+
+:root {
+  --brand: #5a4bff;
+  --ink: #1b2440;
+  --muted: #55607a;
+  --card-bg: #ffffff;
+  --page-bg: #eef1f7;
+  --radius: 16px;
+  --space: 20px;
+  --line: #e4e8f0;
+}
+
+body {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: Vazirmatn, Tahoma, sans-serif;
+  color: var(--ink);
+  background-color: var(--page-bg);
+  line-height: 1.9;
+}
+
+.site-header h1 {
+  margin: 0 0 12px;
+  color: var(--brand);
+}
+
+.menu {
+  margin: 0 0 8px;
+  padding: 0;
+}
+
+.menu li {
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.menu a {
+  display: inline-block;
+  padding: 6px 14px;
+  background-color: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.card {
+  margin-bottom: var(--space);
+  padding: var(--space);
+  background-color: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 12px 30px rgb(23 36 64 / 0.10);
+}
+
+.card h2 {
+  margin: 0 0 10px;
+  color: var(--ink);
+}
+
+.card p {
+  margin: 0 0 10px;
+  color: var(--muted);
+}
+
+.more {
+  color: var(--brand);
+  font-weight: 700;
+}
+
+.site-footer {
+  margin-top: 8px;
+  color: var(--muted);
+  text-align: center;
+}

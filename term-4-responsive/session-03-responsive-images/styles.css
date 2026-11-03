@@ -1,0 +1,36 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f6edda;
+  margin: 0;
+  padding: 16px;
+}
+
+.post {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.hero {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+}
+
+.avatar {
+  width: 96px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
