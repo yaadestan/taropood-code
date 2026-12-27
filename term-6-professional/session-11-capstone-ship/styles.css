@@ -21,6 +21,7 @@
     --ink: #f2f4f8;
     --muted: #aab3c5;
     --line: #2c3644;
+    --brand: #7fb8dc;
   }
 }
 
@@ -54,6 +55,7 @@ body {
   gap: 16px;
   margin: 0;
   padding: 0;
+  list-style: none;
 }
 
 .menu a {
