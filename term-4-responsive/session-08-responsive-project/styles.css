@@ -10,6 +10,7 @@
   --ink: #2c2114;
   --muted: #6b6150;
   --brand: #2a6b93;
+  --on-brand: #ffffff;
   --line: #d8ccae;
 }
 
@@ -19,6 +20,8 @@
     --card: #1e2530;
     --ink: #f2f4f8;
     --muted: #aab3c5;
+    --brand: #6cb6df;
+    --on-brand: #14181f;
     --line: #2c3644;
   }
 }
@@ -113,7 +116,7 @@ body {
   padding: 12px 22px;
   border-radius: 10px;
   background-color: var(--brand);
-  color: #ffffff;
+  color: var(--on-brand);
   font-weight: 700;
 }
 

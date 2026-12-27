@@ -5,6 +5,12 @@
   font-weight: 400;
 }
 
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("https://cdn.jsdelivr.net/npm/@fontsource/vazirmatn/files/vazirmatn-arabic-700-normal.woff2") format("woff2");
+  font-weight: 700;
+}
+
 :root {
   --brand: #5a4bff;
   --ink: #1b2440;
